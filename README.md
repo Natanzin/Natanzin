@@ -9,7 +9,7 @@
 <p>
     :man_student: Graduação - Análise e Desenvolvimento de Sistemas - Centro Universitário IESB <br>
     :man_student: Pós-graduação - Desenvolvimento FullStack e Cloud Computing - Gran Faculdade <br>
-    :man_farmer: Apoio Administrativo II - Superintendência do Desenvolvimento do Centro-Oeste - SUDECO/MIDR <br><br>
+    :man_farmer: Analista de Suporte - Search Tecnologia <br><br>
     Procurando sempre ser melhor!
 </p>
 
